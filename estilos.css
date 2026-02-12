@@ -1,0 +1,15 @@
+body {
+    font-family: "Segoe UI", sans-serif;
+}
+
+.card {
+    transition: transform 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-3px);
+}
+
+textarea {
+    resize: none;
+}
